@@ -75,10 +75,3 @@ if value.isdigit():
     print("\\nConverted value:", value)
 else:
     print("\\nThe value is not a whole-number string.")
-
-
-# PRACTICE
-# 1. Create one variable for each: int, float, str, bool, and None.
-# 2. Convert "250" into an integer and add 50.
-# 3. Ask the user for two numbers and print their sum.
-#    Hint: convert input() values using float() or int().
