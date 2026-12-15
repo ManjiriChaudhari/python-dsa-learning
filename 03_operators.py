@@ -83,10 +83,3 @@ print("\\nWithout parentheses:", result)
 
 result = (2 + 3) * 4
 print("With parentheses:", result)
-
-
-# PRACTICE
-# 1. Take two numbers and display their sum, difference, product and remainder.
-# 2. Check whether a number is even using the modulus operator.
-# 3. Check whether a person is eligible to vote (age >= 18).
-# 4. Check whether "Python" exists in a list of programming languages.
