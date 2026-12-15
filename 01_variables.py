@@ -69,9 +69,3 @@ print("\\n--- Student Report ---")
 print("Student:", student_name)
 print("Total:", total_marks)
 print("Average:", average_marks)
-
-
-# PRACTICE
-# 1. Create variables for your name, city, and favourite programming language.
-# 2. Store marks in three subjects and calculate the total.
-# 3. Create a variable, print it, update it, and print it again.
