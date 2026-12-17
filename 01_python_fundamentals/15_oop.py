@@ -6,7 +6,7 @@
 class Student:
     def display(self):
         print("Hello, I am a student")
-
+ 
 
 student1 = Student()
 student1.display()
